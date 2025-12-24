@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Einheitsbräu – der Podcast</title>
+  <meta name="description" content="Einheitsbräu – Von der Kneipe – in die Kneipe. Interviews, die verbinden." />
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+  <main class="wrap">
+    <header class="top">
+      <img class="logo" src="bildlogo.png" alt="Einheitsbräu Logo" />
+      <p class="note">
+        Hier entsteht noch etwas ganz Besonderes — diese Seite ist aktuell in Arbeit.
+      </p>
+      <h1 class="title">Einheitsbräu <span class="sub">der Podcast</span></h1>
+      <p class="claim">Von der Kneipe – in die Kneipe.</p>
+    </header>
+
+    <section class="textblock" aria-label="Beschreibung">
+      <p>
+        <strong>Einheitsbräu</strong> ist mehr als ein Bier : Es ist ein Gespräch. Ein Dialog über das, was uns
+        verbindet, wenn alles andere auseinanderfällt.
+      </p>
+      <p>
+        So rau wie der Norden, so ehrlich wie der Osten,
+        so gemütlich wie der Süden, so nüchtern wie
+        der Westen. Nichts Besonderes, aber verbindend. Dieses Bier will keine Marke sein, sondern ein Medium  – 
+        ein Anlass, um zuzuhören, zu reden, zu widersprechen.
+      </p>
+    </section>
+
+    <section class="episodes" aria-label="Folgen">
+      <h2>Folgen</h2>
+      <ol class="ep-list">
+        <li class="ep">
+          <div class="ep-meta">
+            <span class="ep-title">Folge 1</span>
+            <span class="ep-status">kommt bald</span>
+          </div>
+        </li>
+        <li class="ep"><div class="ep-meta"><span class="ep-title">Folge 2</span><span class="ep-status">kommt bald</span></div></li>
+        <li class="ep"><div class="ep-meta"><span class="ep-title">Folge 3</span><span class="ep-status">kommt bald</span></div></li>
+        <li class="ep"><div class="ep-meta"><span class="ep-title">Folge 4</span><span class="ep-status">kommt bald</span></div></li>
+        <li class="ep"><div class="ep-meta"><span class="ep-title">Folge 5</span><span class="ep-status">kommt bald</span></div></li>
+        <li class="ep"><div class="ep-meta"><span class="ep-title">Folge 6</span><span class="ep-status">kommt bald</span></div></li>
+      </ol>
+      <p class="hint">Sobald die Interviews online sind, erscheinen hier die Player.</p>
+    </section>
+
+    <footer class="footer">
+      <p>© <span id="year"></span> Einheitsbräu</p>
+    </footer>
+  </main>
+
+  <script>
+    document.getElementById("year").textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>

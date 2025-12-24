@@ -1,0 +1,130 @@
+:root{
+  --bg: #f6f5f2;      /* angenehmes “Bildschirmweiß” */
+  --text: #111111;
+  --muted: #4a4a4a;
+  --hair: rgba(0,0,0,.12);
+  --max: 860px;
+}
+
+/* Cursor: du brauchst eine gedrehte Datei z.B. pfeil-180.png */
+html{
+  cursor: url("pfeil-180.png") 12 12, auto;
+}
+
+*{ box-sizing: border-box; }
+body{
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, "Apple Color Emoji","Segoe UI Emoji";
+  line-height: 1.5;
+}
+
+.wrap{
+  max-width: var(--max);
+  margin: 0 auto;
+  padding: 56px 20px 48px;
+}
+
+.top{
+  border-bottom: 1px solid var(--hair);
+  padding-bottom: 24px;
+  margin-bottom: 24px;
+}
+
+.logo{
+  display: block;
+  width: 140px;
+  height: auto;
+  margin: 0 0 18px 0;
+}
+
+.note{
+  margin: 0 0 16px 0;
+  color: var(--muted);
+  font-size: 14px;
+}
+
+.title{
+  margin: 0;
+  font-size: clamp(32px, 5vw, 44px);
+  letter-spacing: -0.02em;
+  line-height: 1.1;
+}
+
+.sub{
+  font-weight: 400;
+  color: var(--muted);
+}
+
+.claim{
+  margin: 12px 0 0 0;
+  font-size: 18px;
+}
+
+.textblock{
+  padding: 18px 0 6px;
+}
+
+.textblock p{
+  margin: 0 0 12px 0;
+  max-width: 72ch;
+}
+
+.episodes{
+  margin-top: 22px;
+  padding-top: 18px;
+  border-top: 1px solid var(--hair);
+}
+
+.episodes h2{
+  margin: 0 0 14px 0;
+  font-size: 18px;
+  letter-spacing: .02em;
+  text-transform: uppercase;
+}
+
+.ep-list{
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: grid;
+  gap: 10px;
+}
+
+.ep{
+  border: 1px solid var(--hair);
+  border-radius: 12px;
+  padding: 12px 14px;
+  background: rgba(255,255,255,.35);
+}
+
+.ep-meta{
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.ep-title{
+  font-weight: 600;
+}
+
+.ep-status{
+  color: var(--muted);
+  font-size: 14px;
+}
+
+.hint{
+  margin: 12px 0 0 0;
+  color: var(--muted);
+  font-size: 14px;
+}
+
+.footer{
+  margin-top: 34px;
+  padding-top: 18px;
+  border-top: 1px solid var(--hair);
+  color: var(--muted);
+  font-size: 13px;
+}
